@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">{Finsweet}</div>
+            <div class="menu-icon" id="menu-icon">&#9776;</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="layout.html" class="active">Home</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><button class="subscribe-btn">Subscribe</button></li>
+            </ul>
+        </nav>
+        <script>
+            const menuIcon = document.getElementById('menu-icon');
+            const navLinks = document.getElementById('nav-links');
+            menuIcon.addEventListener('click', () => {
+                navLinks.classList.toggle('show');
+            });
+        </script>
+        <div class="con">
+            <h2>CONTACT US</h2>
+            <h1>Let's Start a Conversation</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam veritatis unde facilis ipsam a harum est sed repudiandae asperiores ipsa? Obcaecati, ipsa natus. Distinctio minima nobis saepe adipisci facilis possimus!</p>
+        </div>
+        <div class="purp">
+            <div class="work">
+                <p>Working hours</p>
+                <hr>
+                <h2>Monday To Friday</h2>
+                <h2>9:00 AM to 8:00 PM</h2>
+                <p>Our Support Team is available 24/7</p>
+            </div>
+            <div class="hello">
+                <p>Contact Us</p>
+                <hr>
+                <h2>020 7993 2905</h2>
+                <p>hello@finsweet.com</p>
+            </div>
+        </div>
+        <div class="input">
+            <input type="text" placeholder="Full Name" class="inp">
+            <input type="email" placeholder="Your Email" class="inp">
+            <input type="text" placeholder="Query Related" class="inp">
+            <input type="text" placeholder="Message" class="inp1">
+            <button>Send Message</button>
+        </div>
+        <footer class="foot">
+            <div class="foot-top">
+                <div class="foot-logo">
+                <h2>{Finsweet}</h2>
+                </div>
+                <div class="foot-menu-icon" id="foot-menu-icon">&#9776;</div>
+                <ul class="foot-nav" id="foot-nav">
+                    <li><a href="layout.html">Home</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><button class="foot-btn">Subscribe</button></li>
+                </ul>
+            </div>
+            <div class="news-box">
+                <h2>Subscribe to our news letter to get lastest updates and news</h2>
+                <div class="news-form">
+                    <input type="email" placeholder="Enter Your Email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+            <div class="foot-bott">
+                <p>Finstreet 1182561 Fintown</p>
+                <p>Hello@finsweet.com 020 7993 2905</p>
+            </div>
+        </footer>
+        <script>
+            const footMenuIcon = document.getElementById('foot-menu-icon');
+            const footNav = document.getElementById('foot-nav');
+            footMenuIcon.addEventListener('click', () => {
+                footNav.classList.toggle('show');
+            });
+        </script>
+    </div>
+</body>
+</html>
